@@ -1,0 +1,4 @@
+work/vendor/
+work/tmp/
+*.pyc
+__pycache__/
