@@ -43,11 +43,11 @@ SOURCES = [
     Source("alex-berman", "Alex Berman", "8gi8tCb3Q4I", "The Insane Psychology Behind Cold Email"),
     Source("jason-bay", "Jason Bay", "DAz7BegV-RE", "The Cold Email Strategy That Actually Books Meetings in 2025"),
     Source("josh-braun", "Josh Braun", "nih-QUoidBM", "Cold Emailing 101 - Book Meetings With Emails"),
-    Source("morgan-ingram", "Morgan J. Ingram", "C4WCOJa5Nwo", "LIVE Cold Outreach Sequence tear-downs with Morgan Ingram"),
+    Source("morgan-ingram", "Morgan J. Ingram", "wtcE6CbNix4", "Cold Call Teardown with Morgan Ingram"),
     Source("florin-tatulea", "Florin Tatulea", "YYZUVbMbln8", "How to Use Intent-Based Selling for Huge Sales Development Success"),
     Source("will-allred", "Will Allred", "sVURh0OkNzM", "Will Allred's Cold Email Personalization MASTERCLASS"),
     Source("kyle-coleman", "Kyle Coleman", "7OdRu6_YqGc", "How to Use AI for Prospecting Executives"),
-    Source("belal-batrawy", "Belal Batrawy", "ZQzX4uTV87Y", "Cold Email Subject Line Formulas"),
+    Source("belal-batrawy", "Belal Batrawy", "7xVk6FVwIkY", "Why you should hang up first in cold calls with Belal Batrawy"),
     Source("leslie-venetz", "Leslie Venetz", "iVOM_FozO1o", "How to Master Cold Email Outreach Using the 1-10-100 Rule"),
     Source("jed-mahrle", "Jed Mahrle", "-hDZMFDkMdc", "The NEW Targeted Cold Email Strategy for 2026"),
 ]
