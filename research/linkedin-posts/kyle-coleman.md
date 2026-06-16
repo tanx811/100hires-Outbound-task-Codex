@@ -1,19 +1,25 @@
 # Kyle Coleman - LinkedIn/Public Posts
 
 - LinkedIn profile target: <https://www.linkedin.com/in/kyletcoleman/>
-- Collection method: Brave Search static HTML handle searches plus direct LinkedIn profile/activity attempts.
-- Direct LinkedIn access: HTTP `999`.
+- Collection date: 2026-06-16
+- Collection method attempted: public LinkedIn profile/activity pages, Brave Search static HTML, and handle-specific public post searches.
+- Raw metadata file: `work/raw-linkedin/kyle-coleman.json` (ignored by Git).
 
-## Public Post URLs Found
+## Collection Status
 
-No verifiable public LinkedIn post URLs were exposed by the static searches used in this pass.
+No public individual LinkedIn post URL was verified for Kyle Coleman in this collection pass.
 
-## Manual Review Target
+## Attempts
 
-- Profile: <https://www.linkedin.com/in/kyletcoleman/>
-- Recent activity target: <https://www.linkedin.com/in/kyletcoleman/recent-activity/all/>
+- Direct profile activity target: <https://www.linkedin.com/in/kyletcoleman/recent-activity/all/>
+- Direct LinkedIn activity pages returned HTTP `999` auth-wall responses.
+- Search queries attempted included:
+  - `site:linkedin.com/posts/kyletcoleman prospecting`
+  - `site:linkedin.com/posts/kyletcoleman outbound`
+  - `site:linkedin.com/posts/kyletcoleman AI sales`
+  - `site:linkedin.com/posts/kyle-coleman prospecting`
 
-## Notes
+## Next Step
 
-Kyle Coleman remains in the expert set because the selected video directly covers AI-assisted executive prospecting, a useful current subtopic for B2B SaaS outbound.
+Collect exact recent post text through an authenticated LinkedIn session, then add 2-3 post records using the same format as the verified author files.
 

@@ -1,5 +1,6 @@
 work/vendor/
 work/tmp/
 work/raw-transcripts/
+work/raw-linkedin/
 *.pyc
 __pycache__/

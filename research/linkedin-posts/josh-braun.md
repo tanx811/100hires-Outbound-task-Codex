@@ -1,19 +1,25 @@
 # Josh Braun - LinkedIn/Public Posts
 
 - LinkedIn profile target: <https://www.linkedin.com/in/josh-braun/>
-- Collection method: Brave Search static HTML handle searches plus direct LinkedIn profile/activity attempts.
-- Direct LinkedIn access: HTTP `999`.
+- Collection date: 2026-06-16
+- Collection method attempted: public LinkedIn profile/activity pages, Brave Search static HTML, Bing RSS, Google text-reader search.
+- Raw metadata file: `work/raw-linkedin/josh-braun.json` (ignored by Git).
 
-## Public Post URLs Found
+## Collection Status
 
-No verifiable public LinkedIn post URLs were exposed by the static searches used in this pass.
+No public individual LinkedIn post URL was verified for Josh Braun in this collection pass.
 
-## Manual Review Target
+## Attempts
 
-- Profile: <https://www.linkedin.com/in/josh-braun/>
-- Recent activity target: <https://www.linkedin.com/in/josh-braun/recent-activity/all/>
+- Direct profile activity URL checked: <https://www.linkedin.com/in/josh-braun/recent-activity/all/>
+- Direct LinkedIn activity pages returned HTTP `999` auth-wall responses.
+- Search queries attempted included:
+  - `site:linkedin.com/posts josh braun cold email`
+  - `site:linkedin.com/posts josh braun prospecting`
+  - `site:linkedin.com/posts josh braun sales`
+  - `"Josh Braun" "posted on the topic" "LinkedIn" "cold email"`
 
-## Notes
+## Next Step
 
-Josh Braun remains in the expert set because his YouTube source directly covers cold email and his public sales teaching is highly practitioner-oriented. Authenticated LinkedIn review is needed to collect exact recent post text.
+Collect exact recent post text through an authenticated LinkedIn session, then add 2-3 post records using the same format as the verified author files.
 

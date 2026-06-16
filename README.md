@@ -8,7 +8,7 @@ I chose this topic because it is specific enough to become operational: ICP defi
 
 - 10 practitioner experts with source links and annotations in [`research/sources.md`](research/sources.md).
 - 10 YouTube/video source records in [`research/youtube-transcripts/`](research/youtube-transcripts/).
-- 10 LinkedIn/public-post collection files in [`research/linkedin-posts/`](research/linkedin-posts/).
+- 10 LinkedIn/public-post collection files in [`research/linkedin-posts/`](research/linkedin-posts/), including 19 verified public LinkedIn post records across 6 experts.
 - Collection-method notes in [`research/other/collection-method.md`](research/other/collection-method.md).
 - A reproducible caption-fetch script at [`scripts/fetch_youtube_transcripts.py`](scripts/fetch_youtube_transcripts.py).
 
@@ -40,7 +40,7 @@ python3 scripts/fetch_youtube_transcripts.py
 
 During collection, YouTube metadata retrieval succeeded for all 10 selected videos. The full caption fetch initially worked during candidate verification, but the later scripted run hit YouTube `IpBlocked` responses. The script now records per-source status and writes raw JSON to `work/raw-transcripts/`, which is ignored by Git.
 
-LinkedIn direct requests returned HTTP `999`, so public LinkedIn post URLs were collected through Brave Search static HTML where available. Files in `research/linkedin-posts/` explicitly label which authors have public post URLs and which need authenticated manual review.
+LinkedIn profile/activity pages returned HTTP `999`, but individual public post pages exposed metadata. I collected verified post records for Alex Berman, Jason Bay, Morgan J. Ingram, Florin Tatulea, Will Allred, and Jed Mahrle; Josh Braun, Kyle Coleman, Belal Batrawy, and Leslie Venetz still need authenticated LinkedIn review for exact recent post text.
 
 ## Repo Structure
 
@@ -57,5 +57,5 @@ scripts/
 ## Current Limitations
 
 - Raw full transcripts are not committed. The repo stores metadata, source records, and collection status.
-- Some LinkedIn authors require authenticated review for exact latest post text because unauthenticated scraping was blocked.
+- Four LinkedIn authors require authenticated review for exact latest post text because their public post URLs were not exposed by unauthenticated search/activity-page collection.
 - Rerunning the transcript script from a non-blocked network should populate `work/raw-transcripts/manifest.json` and one raw JSON file per selected video.

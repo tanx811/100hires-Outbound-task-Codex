@@ -1,18 +1,36 @@
 # Jason Bay - LinkedIn/Public Posts
 
-- LinkedIn profile target: <https://www.linkedin.com/in/jasondbay/>
-- Collection method: Brave Search static HTML for `site:linkedin.com/posts jasondbay cold email outbound`.
-- Direct LinkedIn access: HTTP `999`, so post text was not scraped from LinkedIn.
+- LinkedIn profile: <https://www.linkedin.com/in/jasondbay/>
+- Collection date: 2026-06-16
+- Collection method: public LinkedIn post pages plus `scripts/collect_linkedin_posts.py`.
+- Raw metadata file: `work/raw-linkedin/jason-bay.json` (ignored by Git).
 
-## Public Post URLs Found
+## Verified Posts
 
-- 2024-02-08 - `ai-generated-cold-emails` - <https://www.linkedin.com/posts/jasondbay_ai-generated-cold-emails-activity-7161343851473870850-sqPo>
-- 2023-10-12 - `sales-prospecting-outbound` - <https://www.linkedin.com/posts/jasondbay_sales-prospecting-outbound-activity-7118206306963832833-XttI>
-- 2023-10-11 - `sales-prospecting-outbound` - <https://www.linkedin.com/posts/jasondbay_sales-prospecting-outbound-activity-7117842311606067202-LCPH>
-- 2023-08-29 - `sales-prospecting-outbound` - <https://www.linkedin.com/posts/jasondbay_sales-prospecting-outbound-activity-7102259438702448641-nI04>
-- 2021-07-08 - `sales-prospecting-outbound` - <https://www.linkedin.com/posts/jasondbay_sales-prospecting-outbound-activity-6818871416583286784-4jiw/>
+### 2024-02-08 - AI-assisted cold email review
 
-## Notes
+- URL: <https://www.linkedin.com/posts/jasondbay_ai-generated-cold-emails-activity-7161343851473870850-sqPo>
+- Public page title: `I used AI to write 3 cold emails to prospects`
+- Public page author: Jason Bay
+- Comments shown by LinkedIn metadata: 41
+- Short excerpt: "3 cold emails to prospects"
+- Research notes: Bay tests AI on active prospect conversations. Useful for a playbook section on using AI to spot missed angles, while still tying outreach to real active conversations.
 
-Search results show repeated focus on prospecting, outbound, AI-generated cold emails, and meeting generation.
+### 2023-10-12 - Mobile-ready cold email framework
+
+- URL: <https://www.linkedin.com/posts/jasondbay_sales-prospecting-outbound-activity-7118206306963832833-XttI>
+- Public page title: `Your objective with cold email: open, read, reply`
+- Public page author: Jason Bay
+- Comments shown by LinkedIn metadata: 35
+- Short excerpt: "open, read, reply"
+- Research notes: Bay emphasizes short, mobile-optimized cold emails and a message structure built around reason, problem, proof, and call to action. This is directly useful for the copywriting checklist.
+
+### 2023-10-11 - Preview text and open rates
+
+- URL: <https://www.linkedin.com/posts/jasondbay_sales-prospecting-outbound-activity-7117842311606067202-LCPH>
+- Public page title: `Your objective with cold email: open, read, reply`
+- Public page author: Jason Bay
+- Comments shown by LinkedIn metadata: 58
+- Short excerpt: "Optimizing preview text"
+- Research notes: Bay treats the first line as preview text, not filler. Useful for the playbook section on opening lines, internal-style messaging, and making emails about the buyer rather than the sender.
 

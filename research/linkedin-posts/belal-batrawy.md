@@ -1,19 +1,25 @@
 # Belal Batrawy - LinkedIn/Public Posts
 
 - LinkedIn profile target: <https://www.linkedin.com/in/belalbatrawy/>
-- Collection method: Brave Search static HTML handle searches plus direct LinkedIn profile/activity attempts.
-- Direct LinkedIn access: HTTP `999`.
+- Collection date: 2026-06-16
+- Collection method attempted: public LinkedIn profile/activity pages, Brave Search static HTML, DuckDuckGo, Bing RSS, and text-reader search.
+- Raw metadata file: `work/raw-linkedin/belal-batrawy.json` (ignored by Git).
 
-## Public Post URLs Found
+## Collection Status
 
-No verifiable public LinkedIn post URLs were exposed by the static searches used in this pass.
+No public individual LinkedIn post URL was verified for Belal Batrawy in this collection pass.
 
-## Manual Review Target
+## Attempts
 
-- Profile: <https://www.linkedin.com/in/belalbatrawy/>
-- Recent activity target: <https://www.linkedin.com/in/belalbatrawy/recent-activity/all/>
+- Direct profile activity target: <https://www.linkedin.com/in/belalbatrawy/recent-activity/all/>
+- Direct LinkedIn activity pages returned HTTP `999` auth-wall responses.
+- Search queries attempted included:
+  - `site:linkedin.com/posts/belalbatrawy cold calling`
+  - `site:linkedin.com/posts/belalbatrawy sales`
+  - `site:linkedin.com/posts/belal-batrawy cold call`
+  - `"Belal Batrawy" "linkedin.com/posts"`
 
-## Notes
+## Next Step
 
-Belal Batrawy remains in the expert set because his public outbound material is tactical and behavior-focused, especially around cold calling and rep judgment.
+Collect exact recent post text through an authenticated LinkedIn session, then add 2-3 post records using the same format as the verified author files.
 

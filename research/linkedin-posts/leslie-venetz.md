@@ -1,19 +1,25 @@
 # Leslie Venetz - LinkedIn/Public Posts
 
 - LinkedIn profile target: <https://www.linkedin.com/in/leslievenetz/>
-- Collection method: Brave Search static HTML handle searches plus direct LinkedIn profile/activity attempts.
-- Direct LinkedIn access: HTTP `999`.
+- Collection date: 2026-06-16
+- Collection method attempted: public LinkedIn profile/activity pages, Brave Search static HTML, DuckDuckGo, and Google text-reader search.
+- Raw metadata file: `work/raw-linkedin/leslie-venetz.json` (ignored by Git).
 
-## Public Post URLs Found
+## Collection Status
 
-No verifiable public LinkedIn post URLs were exposed by the static searches used in this pass.
+No public individual LinkedIn post URL was verified for Leslie Venetz in this collection pass.
 
-## Manual Review Target
+## Attempts
 
-- Profile: <https://www.linkedin.com/in/leslievenetz/>
-- Recent activity target: <https://www.linkedin.com/in/leslievenetz/recent-activity/all/>
+- Direct profile activity target: <https://www.linkedin.com/in/leslievenetz/recent-activity/all/>
+- Direct LinkedIn activity pages returned HTTP `999` auth-wall responses.
+- Search queries attempted included:
+  - `site:linkedin.com/posts/leslievenetz cold email`
+  - `site:linkedin.com/posts/leslievenetz sales`
+  - `site:linkedin.com/posts/leslievenetz outbound`
+  - `site:linkedin.com/posts/leslievenetz_ cold email`
 
-## Notes
+## Next Step
 
-Leslie Venetz remains in the expert set because the selected 2026 source directly addresses cold email depth, prioritization, and personalization workflow.
+Collect exact recent post text through an authenticated LinkedIn session, then add 2-3 post records using the same format as the verified author files.
 

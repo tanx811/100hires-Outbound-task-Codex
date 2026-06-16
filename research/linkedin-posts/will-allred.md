@@ -1,18 +1,36 @@
 # Will Allred - LinkedIn/Public Posts
 
-- LinkedIn profile target: <https://www.linkedin.com/in/williamallred/>
-- Collection method: Brave Search static HTML for `site:linkedin.com/posts will allred lavender cold email`.
-- Direct LinkedIn access: HTTP `999`, so post text was not scraped from LinkedIn.
+- LinkedIn profile: <https://www.linkedin.com/in/williamallred/>
+- Collection date: 2026-06-16
+- Collection method: public LinkedIn post pages plus `scripts/collect_linkedin_posts.py`.
+- Raw metadata file: `work/raw-linkedin/will-allred.json` (ignored by Git).
 
-## Public Post URLs Found
+## Verified Posts
 
-- 2024-09-26 - `just-gave-this-cold-email-love-on-a-webinar` - <https://www.linkedin.com/posts/williamallred_just-gave-this-cold-email-love-on-a-webinar-activity-7245149420088889344-YD_e>
-- 2024-09-16 - `lets-review-a-cold-email-i-sent-id-never` - <https://www.linkedin.com/posts/williamallred_lets-review-a-cold-email-i-sent-id-never-activity-7241420692619948032-jvbk>
-- 2024-09-11 - `in-30-seconds-heres-cold-email-personalization` - <https://www.linkedin.com/posts/williamallred_in-30-seconds-heres-cold-email-personalization-activity-7239610718734483456-m4Hl>
-- 2024-08-23 - `ya-i-write-about-cold-email-but-if-you` - <https://www.linkedin.com/posts/williamallred_ya-i-write-about-cold-email-but-if-you-activity-7232736267669573632-FVtF>
-- 2021-12-07 - `yesterday-i-showed-a-cold-email-using-bar` - <https://www.linkedin.com/posts/williamallred_yesterday-i-showed-a-cold-email-using-bar-activity-6873960117277118464-bCrc>
+### 2024-09-26 - Cold email rewrite checklist
 
-## Notes
+- URL: <https://www.linkedin.com/posts/williamallred_just-gave-this-cold-email-love-on-a-webinar-activity-7245149420088889344-YD_e>
+- Public page title: `Just gave this cold email LOVE on a webinar`
+- Public page author: Will Allred
+- Comments shown by LinkedIn metadata: 21
+- Short excerpt: "it is short"
+- Research notes: Allred praises short copy, specific named references, mid-email questions, and persona-specific proof. Useful for a teardown rubric for cold email review.
 
-Search results show exactly the kind of source material needed for a tactical playbook: email reviews, personalization, and webinar-based cold email teardown content.
+### 2024-09-16 - Human judgment plus AI support
+
+- URL: <https://www.linkedin.com/posts/williamallred_lets-review-a-cold-email-i-sent-id-never-activity-7241420692619948032-jvbk>
+- Public page title: `Let's review a cold email I sent`
+- Public page author: Will Allred
+- Comments shown by LinkedIn metadata: 13
+- Short excerpt: "never let AI write this"
+- Research notes: Allred explains why a high-stakes executive email needs human strategy, even if AI can help with analysis or editing. Useful for the AI guardrails section.
+
+### 2024-09-11 - Personalization from trigger plus context
+
+- URL: <https://www.linkedin.com/posts/williamallred_in-30-seconds-heres-cold-email-personalization-activity-7239610718734483456-m4Hl>
+- Public page title: `How Lavender helps you with email personalization`
+- Public page author: Will Allred
+- Comments shown by LinkedIn metadata: 7
+- Short excerpt: "cold email personalization"
+- Research notes: Allred combines a trigger event, past experience, and competitor context before drafting. Useful for defining personalization as evidence-based relevance rather than decoration.
 

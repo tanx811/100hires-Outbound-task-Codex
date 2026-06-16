@@ -29,12 +29,15 @@ Tools used:
 - Direct LinkedIn profile/activity requests.
 - Brave Search static HTML queries for `site:linkedin.com/posts`.
 - LinkedIn activity ID timestamp decoding: `activity_id >> 22` gives an approximate UTC millisecond timestamp for the post.
+- Public LinkedIn individual post pages, parsed with `scripts/collect_linkedin_posts.py`.
 
 Result:
 
 - Direct LinkedIn requests returned HTTP `999`, which is LinkedIn's anti-bot response for unauthenticated access.
-- Brave Search exposed public LinkedIn post URLs for Alex Berman, Jason Bay, Morgan J. Ingram, Florin Tatulea, Will Allred, and several query-related `outboundsales` posts.
-- For Josh Braun, Kyle Coleman, Belal Batrawy, Leslie Venetz, and Jed Mahrle, the repo records authenticated manual-review targets rather than claiming unverified post text.
+- Individual public LinkedIn post pages exposed metadata for 19 posts across 6 experts: Alex Berman, Jason Bay, Morgan J. Ingram, Florin Tatulea, Will Allred, and Jed Mahrle.
+- The `outboundsales` public post URLs were verified as Jed Mahrle-authored posts through LinkedIn page metadata.
+- For Josh Braun, Kyle Coleman, Belal Batrawy, and Leslie Venetz, the repo records authenticated manual-review targets rather than claiming unverified post text.
+- To avoid republishing long copyrighted posts, the committed author files include post URLs, dates, public titles, comment counts, short excerpts, and paraphrased research notes. Full raw metadata is kept in `work/raw-linkedin/`, which is ignored by Git.
 
 ## Reproducibility
 
@@ -43,6 +46,7 @@ Run:
 ```bash
 python3 -m pip install --target work/vendor youtube-transcript-api requests
 python3 scripts/fetch_youtube_transcripts.py
+python3 scripts/collect_linkedin_posts.py
 ```
 
 Expected raw output:
@@ -50,4 +54,6 @@ Expected raw output:
 ```text
 work/raw-transcripts/<expert-slug>.json
 work/raw-transcripts/manifest.json
+work/raw-linkedin/<expert-slug>.json
+work/raw-linkedin/manifest.json
 ```
