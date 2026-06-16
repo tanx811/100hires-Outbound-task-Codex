@@ -1,20 +1,61 @@
 # Cold Outreach Pipeline for B2B SaaS
 
-This repository collects high-signal public material from practitioners who teach and operate B2B SaaS outbound systems.
+This repository is a research project for building a future playbook on **cold outreach pipeline for B2B SaaS**.
 
-## Chosen Topic
+I chose this topic because it is specific enough to become operational: ICP definition, account prioritization, buying triggers, cold email, cold calling, sequencing, deliverability, AI-assisted research, and pipeline measurement all fit into one workflow.
 
-**Cold outreach pipeline for B2B SaaS**
+## What I Collected
 
-I chose this topic because it has a clear operating surface: ICP selection, account sourcing, trigger-based prioritization, email copy, sequencing, cold calling, deliverability, qualification, and handoff. The selected experts are included because they actively teach from direct sales, outbound, RevOps, or agency/operator experience rather than writing generic commentary about outbound.
+- 10 practitioner experts with source links and annotations in [`research/sources.md`](research/sources.md).
+- 10 YouTube/video source records in [`research/youtube-transcripts/`](research/youtube-transcripts/).
+- 10 LinkedIn/public-post collection files in [`research/linkedin-posts/`](research/linkedin-posts/).
+- Collection-method notes in [`research/other/collection-method.md`](research/other/collection-method.md).
+- A reproducible caption-fetch script at [`scripts/fetch_youtube_transcripts.py`](scripts/fetch_youtube_transcripts.py).
 
-## Repository Structure
+## Expert Set
 
-- `research/sources.md` - expert list with links, dates, and annotations.
-- `research/linkedin-posts/` - manually collected LinkedIn/public post notes organized by author.
-- `research/youtube-transcripts/` - transcript files organized by video.
-- `research/other/` - supporting materials and collection notes.
+The selected experts are:
 
-## Collection Status
+1. Alex Berman
+2. Jason Bay
+3. Josh Braun
+4. Morgan J. Ingram
+5. Florin Tatulea
+6. Will Allred
+7. Kyle Coleman
+8. Belal Batrawy
+9. Leslie Venetz
+10. Jed Mahrle
 
-In progress. The first pass will prioritize YouTube/public video transcripts and then add LinkedIn/public-post notes where directly accessible.
+I selected them because they are operators, trainers, founders, or GTM practitioners whose public material focuses on doing outbound rather than generic commentary. Together, they cover cold email copy, prospect psychology, SDR execution, cold calling, personalization, intent-based selling, AI-assisted prospecting, and targeted outbound strategy.
+
+## Tooling And Collection Status
+
+The project uses `youtube-transcript-api` as the free transcript/caption collection method:
+
+```bash
+python3 -m pip install --target work/vendor youtube-transcript-api requests
+python3 scripts/fetch_youtube_transcripts.py
+```
+
+During collection, YouTube metadata retrieval succeeded for all 10 selected videos. The full caption fetch initially worked during candidate verification, but the later scripted run hit YouTube `IpBlocked` responses. The script now records per-source status and writes raw JSON to `work/raw-transcripts/`, which is ignored by Git.
+
+LinkedIn direct requests returned HTTP `999`, so public LinkedIn post URLs were collected through Brave Search static HTML where available. Files in `research/linkedin-posts/` explicitly label which authors have public post URLs and which need authenticated manual review.
+
+## Repo Structure
+
+```text
+research/
+  sources.md
+  linkedin-posts/
+  youtube-transcripts/
+  other/
+scripts/
+  fetch_youtube_transcripts.py
+```
+
+## Current Limitations
+
+- Raw full transcripts are not committed. The repo stores metadata, source records, and collection status.
+- Some LinkedIn authors require authenticated review for exact latest post text because unauthenticated scraping was blocked.
+- Rerunning the transcript script from a non-blocked network should populate `work/raw-transcripts/manifest.json` and one raw JSON file per selected video.
