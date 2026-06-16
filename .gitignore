@@ -1,4 +1,5 @@
 work/vendor/
 work/tmp/
+work/raw-transcripts/
 *.pyc
 __pycache__/
